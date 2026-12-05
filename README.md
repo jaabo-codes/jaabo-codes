@@ -1,17 +1,116 @@
-<h1 align="center">Hi 👋, I'm Mustajab Ullah Baig </h1>
-<h3 align="center">A passionate Frontend Developer  | React.Js | Next.Js | Vue.Js | TailwindCss</h3>
+# Hi 👋, I'm Mustajab Ullah Baig
 
-<p align="left"> <a href="(https://x.com/Mustajaaab)" target="blank"><img src="https://img.shields.io/twitter/follow/Mustajaaab?logo=twitter&style=for-the-badge" alt="Mustajaaab" /></a> </p>
-- 📫 How to reach me "nabi.mustajab@gmail.com"
+### 🚀 Aspiring DevOps Engineer | Full-Stack Developer
 
-- 📄 Know about my experiences    [(https://www.linkedin.com/in/mustajab-ullah/)]
+I'm passionate about DevOps, automation, cloud technologies, and building scalable applications.
 
-<h3 align="left">Connect with me :</h3>
+Currently, I'm focusing on DevOps Engineering, improving my Linux and scripting skills, and learning how to automate development workflows and manage application deployments.
+
+- 🔭 Currently learning **DevOps Engineering**
+- 🌱 Exploring **CI/CD, GitHub Actions, Linux, and Networking**
+- 💻 Interested in **Automation, Cloud Computing, and Infrastructure**
+- 🐧 Working with **Linux and Bash Scripting**
+- ⚡ Background in **Full-Stack Development (MERN Stack)**
+- 📫 Reach me at: [**nabi.mustajab@gmail.com**](mailto:nabi.mustajab@gmail.com)
+
+---
+
+### 💻 Full-Stack Development (MERN Stack)
+
 <p align="left">
-<a href="(https://x.com/Mustajaaab)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Mustajaaaaab"  height="30" width="40" /></a>
-<a href="(https://www.linkedin.com/in/mustajab-ullah/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/mustajab-ullah/" height="30" width="40" /></a>
-<a href="https://www.instagram.com/j4abo._.69?igsh=cWE4YmxjNmdqNmli" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/j4abo._.69?igsh=cWE4YmxjNmdqNmli" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>  </p>
+**Frontend Technologies**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,vue,tailwind" />
+</p>
+
+**Backend Technologies & Databases**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" />
+</p>
+
+---
+
+### ⚙️ DevOps Tools & Technologies
+
+**Operating Systems & Scripting**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,bash,python" />
+</p>
+
+**Version Control & CI/CD**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins" />
+</p>
+
+**Containerization & Orchestration**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
+</p>
+
+**Cloud & Infrastructure**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,terraform,ansible" />
+</p>
+
+**Monitoring & Web Servers**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,nginx" />
+</p>
+
+---
+
+### 📚 Currently Learning
+
+- Linux Administration
+- Bash Scripting and Automation
+- Computer Networking
+- Git and GitHub
+- GitHub Actions and CI/CD Pipelines
+- Docker and Containerization
+- Kubernetes and Container Orchestration
+- Cloud Computing and AWS
+- Infrastructure as Code (Terraform)
+- Configuration Management (Ansible)
+
+---
+
+### 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mustajab-ullah/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://x.com/Mustajaaab" target="_blank">
+    <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x" />
+  </a>
+  <a href="https://www.instagram.com/j4abo._.69" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="left">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mustajab-59&show_icons=true&theme=tokyonight&include_all_commits=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustajab-59&layout=compact&theme=tokyonight" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mustajab-59&theme=tokyonight" />
+</p>
+
+---
+
+⭐ *Learning, building, automating, and improving every day.*
