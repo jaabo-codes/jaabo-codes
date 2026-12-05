@@ -100,12 +100,19 @@ Currently, I'm focusing on DevOps Engineering, improving my Linux and scripting 
 
 ---
 
+
 ### 📊 GitHub Statistics
 
-<p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jaabo-codes&show_icons=true&theme=tokyonight&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaabo-codes&layout=compact&theme=tokyonight" />
+<p align="center">
+  <img height="180em"
+    src="https://github-stats-extended.vercel.app/api?username=jaabo-codes&show_icons=true&theme=tokyonight&include_all_commits=true"
+    alt="GitHub Stats" />
+
+  <img height="180em"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=jaabo-codes&layout=compact&theme=tokyonight"
+    alt="Top Languages" />
 </p>
+
 
 <p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=jaabo-codes&theme=tokyonight" />
