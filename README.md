@@ -103,7 +103,7 @@ Currently, I'm focusing on DevOps Engineering, improving my Linux and scripting 
 
 ### 📊 GitHub Statistics
 
-<p align="center">
+<p align="left">
   <img height="180em"
     src="https://github-stats-extended.vercel.app/api?username=jaabo-codes&show_icons=true&theme=tokyonight&include_all_commits=true"
     alt="GitHub Stats" />
