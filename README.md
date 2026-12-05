@@ -103,8 +103,8 @@ Currently, I'm focusing on DevOps Engineering, improving my Linux and scripting 
 ### 📊 GitHub Statistics
 
 <p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mustajab-59&show_icons=true&theme=tokyonight&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustajab-59&layout=compact&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jaabo-codes&show_icons=true&theme=tokyonight&include_all_commits=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaabo-codes&layout=compact&theme=tokyonight" />
 </p>
 
 <p align="left">
